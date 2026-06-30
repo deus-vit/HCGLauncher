@@ -1,0 +1,16 @@
+# PyInstaller
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+
+# Datos locales del usuario
+config.json
+launcher.log
+logs/
+local/
+mods/
+config/
+resourcepacks/
+observable_announce
